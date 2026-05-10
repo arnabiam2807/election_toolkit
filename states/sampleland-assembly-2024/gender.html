@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gender — Sampleland — Assembly 2024</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+(function(){try{var t=localStorage.getItem('eci_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+  <script src="chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="back-bar"><div class="site-wrap"><a href="../../index.html">← All states</a></div></div><header class="site-header">
+    <div class="site-wrap">
+      <h1>Sampleland — Assembly 2024</h1>
+      <div class="site-header-right">
+        <span class="meta">⚠ FICTIONAL DEMO — synthetic 60-AC state with made-up districts and parties. Used to demonstrate every page. Numbers here are NOT real and cannot be compared to any actual Indian state.</span>
+        
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav">
+    <div class="site-wrap">
+      <ul><li><a href="index.html">Overview</a></li><li><a href="seats.html">Seats</a></li><li><a href="parties.html">Parties</a></li><li><a href="districts.html">Districts</a></li><li><a href="demographics.html">Demographics</a></li><li><a href="gender.html">Gender</a></li><li><a href="swing.html">Swing</a></li><li><a href="sir.html">SIR Impact</a></li><li><a href="survey.html">Survey</a></li><li><a href="survey_deep.html">Deep Survey</a></li><li><a href="strengths.html">Strengths & Weaknesses</a></li><li><a href="news.html">News</a></li><li><a href="findings.html">Findings</a></li></ul>
+    </div>
+  </nav>
+  <div class="site-wrap">
+    <main class="page"><div class="demo-banner">⚠ FICTIONAL DEMO DATA · Numbers on this site are SYNTHETIC and do not represent any real election. Real data must be uploaded via the admin upload page.</div>
+      <h2>Gender analysis</h2><p class="lead">Two distinct things: who voted (turnout)
+        and who contested/won (candidates). ECI publishes both. ECI does NOT publish
+        which gender voted for which party — that's a secret-ballot system, only knowable
+        through post-poll surveys.</p>
+                <div class="card">
+                  <h3>Candidate gender breakdown</h3>
+                  <table class="data-table">
+                    <thead><tr><th>Party</th><th class="num">Male</th>
+                      <th class="num">Female</th><th class="num">Female %</th></tr></thead>
+                    <tbody><tr><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">56</td><td class="num">4</td><td class="num">6.7%</td></tr><tr><td><span class="party-pill" style="background:#19aaed">INC</span></td><td class="num">54</td><td class="num">6</td><td class="num">10.0%</td></tr><tr><td><span class="party-pill" style="background:#7d7d7d">IND</span></td><td class="num">49</td><td class="num">11</td><td class="num">18.3%</td></tr><tr><td><span class="party-pill" style="background:#c01818">LeftFront</span></td><td class="num">52</td><td class="num">8</td><td class="num">13.3%</td></tr><tr><td><span class="party-pill" style="background:#9b51e0">RJP</span></td><td class="num">52</td><td class="num">8</td><td class="num">13.3%</td></tr></tbody>
+                  </table>
+                </div>
+                <div class="card">
+                  <h3>Women candidate strike rate</h3>
+                  <p class="subtle">Of all women fielded by each party, what % won.</p>
+                  <table class="data-table">
+                    <thead><tr><th>Party</th><th class="num">Contested</th>
+                      <th class="num">Won</th><th class="num">Strike rate</th></tr></thead>
+                    <tbody><tr><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">4</td><td class="num">3</td><td class="num">75.0%</td></tr><tr><td><span class="party-pill" style="background:#19aaed">INC</span></td><td class="num">6</td><td class="num">1</td><td class="num">16.7%</td></tr><tr><td><span class="party-pill" style="background:#7d7d7d">IND</span></td><td class="num">11</td><td class="num">0</td><td class="num">0.0%</td></tr><tr><td><span class="party-pill" style="background:#c01818">LeftFront</span></td><td class="num">8</td><td class="num">0</td><td class="num">0.0%</td></tr><tr><td><span class="party-pill" style="background:#9b51e0">RJP</span></td><td class="num">8</td><td class="num">0</td><td class="num">0.0%</td></tr></tbody>
+                  </table>
+                </div>
+                <div class="card">
+                  <h3>Gender turnout summary</h3>
+                  
+                <div class="stats-grid">
+                  <div class="stat-tile">
+                    <div class="label">Male turnout</div>
+                    <div class="value">73.7%</div>
+                  </div>
+                  <div class="stat-tile">
+                    <div class="label">Female turnout</div>
+                    <div class="value">66.8%</div>
+                  </div>
+                  <div class="stat-tile">
+                    <div class="label">ACs with higher female turnout</div>
+                    <div class="value">13</div>
+                  </div>
+                  <div class="stat-tile">
+                    <div class="label">ACs with higher male turnout</div>
+                    <div class="value">47</div>
+                  </div>
+                </div>
+                </div>
+                <div class="card">
+                  <h3>Per-AC turnout: male vs female</h3>
+                  <p class="subtle">Each dot = one constituency. Above the line means women turned out at higher rate.</p>
+                  <div class="chart-wrap">
+                    <canvas id="turnoutChart"></canvas>
+                  </div>
+                </div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-wrap">
+      Generated by ECI Election Analyzer toolkit. All findings are constituency-level
+      correlations unless explicitly cross-validated against survey microdata. Read
+      the <a href="findings.html">full caveats</a>.
+    </div>
+  </footer>
+  <script src="gate.js"></script>
+  <script src="site.js"></script>
+  
+                <script>
+                  const td = [{"ac": 1, "male": 68.85, "female": 57.04}, {"ac": 2, "male": 69.59, "female": 56.26}, {"ac": 3, "male": 77.29, "female": 64.86}, {"ac": 4, "male": 75.66, "female": 70.0}, {"ac": 5, "male": 73.37, "female": 67.12}, {"ac": 6, "male": 70.04, "female": 62.95}, {"ac": 7, "male": 69.84, "female": 59.43}, {"ac": 8, "male": 71.96, "female": 82.95}, {"ac": 9, "male": 68.93, "female": 83.13}, {"ac": 10, "male": 70.6, "female": 76.0}, {"ac": 11, "male": 71.54, "female": 83.83}, {"ac": 12, "male": 74.65, "female": 75.77}, {"ac": 13, "male": 75.48, "female": 79.93}, {"ac": 14, "male": 76.1, "female": 81.02}, {"ac": 15, "male": 73.36, "female": 56.26}, {"ac": 16, "male": 70.67, "female": 56.47}, {"ac": 17, "male": 70.84, "female": 67.63}, {"ac": 18, "male": 77.12, "female": 64.28}, {"ac": 19, "male": 75.44, "female": 63.49}, {"ac": 20, "male": 74.34, "female": 63.36}, {"ac": 21, "male": 68.86, "female": 67.54}, {"ac": 22, "male": 79.06, "female": 63.19}, {"ac": 23, "male": 79.55, "female": 62.96}, {"ac": 24, "male": 70.6, "female": 58.08}, {"ac": 25, "male": 73.18, "female": 55.01}, {"ac": 26, "male": 68.39, "female": 67.47}, {"ac": 27, "male": 79.29, "female": 57.62}, {"ac": 28, "male": 71.91, "female": 65.65}, {"ac": 29, "male": 77.11, "female": 62.01}, {"ac": 30, "male": 74.0, "female": 70.4}, {"ac": 31, "male": 79.98, "female": 69.45}, {"ac": 32, "male": 71.01, "female": 59.88}, {"ac": 33, "male": 79.92, "female": 64.9}, {"ac": 34, "male": 75.67, "female": 63.95}, {"ac": 35, "male": 70.45, "female": 70.86}, {"ac": 36, "male": 71.64, "female": 69.16}, {"ac": 37, "male": 79.82, "female": 71.76}, {"ac": 38, "male": 71.23, "female": 68.57}, {"ac": 39, "male": 74.73, "female": 64.3}, {"ac": 40, "male": 72.9, "female": 65.82}, {"ac": 41, "male": 71.97, "female": 60.67}, {"ac": 42, "male": 78.21, "female": 58.21}, {"ac": 43, "male": 77.11, "female": 74.96}, {"ac": 44, "male": 71.8, "female": 72.27}, {"ac": 45, "male": 71.3, "female": 80.53}, {"ac": 46, "male": 74.98, "female": 72.71}, {"ac": 47, "male": 69.86, "female": 83.03}, {"ac": 48, "male": 73.31, "female": 77.78}, {"ac": 49, "male": 78.72, "female": 82.44}, {"ac": 50, "male": 78.85, "female": 58.04}, {"ac": 51, "male": 70.43, "female": 57.55}, {"ac": 52, "male": 75.19, "female": 67.32}, {"ac": 53, "male": 71.6, "female": 63.4}, {"ac": 54, "male": 70.69, "female": 61.11}, {"ac": 55, "male": 76.54, "female": 60.99}, {"ac": 56, "male": 75.73, "female": 62.47}, {"ac": 57, "male": 77.73, "female": 68.2}, {"ac": 58, "male": 73.7, "female": 56.75}, {"ac": 59, "male": 68.51, "female": 59.17}, {"ac": 60, "male": 72.97, "female": 62.73}];
+                  new Chart(document.getElementById("turnoutChart"), {
+                    type: "scatter",
+                    data: {
+                      datasets: [{
+                        label: "Constituencies",
+                        data: td.map(d => ({ x: d.male, y: d.female })),
+                        backgroundColor: "rgba(31,56,100,0.4)",
+                        pointRadius: 4,
+                      }],
+                    },
+                    options: { ...chartDefaults(),
+                      plugins: {
+                        legend: { display: false },
+                        tooltip: { callbacks: {
+                          label: ctx => `M: ${ctx.parsed.x.toFixed(1)}%, F: ${ctx.parsed.y.toFixed(1)}%`,
+                        } },
+                      },
+                      scales: {
+                        x: { title: { display: true, text: "Male turnout %" },
+                              ticks: { callback: v => v + "%" } },
+                        y: { title: { display: true, text: "Female turnout %" },
+                              ticks: { callback: v => v + "%" } },
+                      },
+                    },
+                  });
+                </script>
+</body>
+</html>

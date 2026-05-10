@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Demographics — Sampleland — Assembly 2024</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+(function(){try{var t=localStorage.getItem('eci_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+  <script src="chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="back-bar"><div class="site-wrap"><a href="../../index.html">← All states</a></div></div><header class="site-header">
+    <div class="site-wrap">
+      <h1>Sampleland — Assembly 2024</h1>
+      <div class="site-header-right">
+        <span class="meta">⚠ FICTIONAL DEMO — synthetic 60-AC state with made-up districts and parties. Used to demonstrate every page. Numbers here are NOT real and cannot be compared to any actual Indian state.</span>
+        
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav">
+    <div class="site-wrap">
+      <ul><li><a href="index.html">Overview</a></li><li><a href="seats.html">Seats</a></li><li><a href="parties.html">Parties</a></li><li><a href="districts.html">Districts</a></li><li><a href="demographics.html">Demographics</a></li><li><a href="gender.html">Gender</a></li><li><a href="swing.html">Swing</a></li><li><a href="sir.html">SIR Impact</a></li><li><a href="survey.html">Survey</a></li><li><a href="survey_deep.html">Deep Survey</a></li><li><a href="strengths.html">Strengths & Weaknesses</a></li><li><a href="news.html">News</a></li><li><a href="findings.html">Findings</a></li></ul>
+    </div>
+  </nav>
+  <div class="site-wrap">
+    <main class="page"><div class="demo-banner">⚠ FICTIONAL DEMO DATA · Numbers on this site are SYNTHETIC and do not represent any real election. Real data must be uploaded via the admin upload page.</div>
+      
+        <h2>Demographics</h2>
+        <p class="lead">Pearson correlation between each party's vote share and demographic
+        features at constituency level.</p>
+
+        <div class="caveat">
+        These are <strong>constituency-level correlations, not individual voting behavior.</strong>
+        A negative r between BJP and muslim_pct does NOT mean Muslims didn't vote BJP — it
+        means BJP got fewer votes in seats with more Muslims. The two look the same; only the
+        first is supported by this data. Cross-validate against survey toplines on the
+        <a href="survey.html">Survey</a> page.
+        </div>
+
+        <div class="card">
+          <h3>Correlation matrix: party × demographic feature</h3>
+          <table class="data-table"><thead><tr><th>Party</th><th class='num'>sc_pct</th><th class='num'>st_pct</th><th class='num'>muslim_pct</th><th class='num'>literacy_pct</th><th class='num'>sex_ratio</th><th class='num'>urban_pct</th></tr></thead><tbody><tr><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num" style="background:rgba(194,65,12,0.18);font-weight:600">-0.21</td><td class="num" style="background:rgba(21,128,61,0.05);font-weight:600">0.06</td><td class="num" style="background:rgba(194,65,12,0.33);font-weight:600">-0.38</td><td class="num" style="background:rgba(21,128,61,0.10);font-weight:600">0.12</td><td class="num" style="background:rgba(21,128,61,0.00);font-weight:600">0.00</td><td class="num" style="background:rgba(194,65,12,0.02);font-weight:600">-0.03</td></tr><tr><td><span class="party-pill" style="background:#19aaed">INC</span></td><td class="num" style="background:rgba(194,65,12,0.09);font-weight:600">-0.10</td><td class="num" style="background:rgba(194,65,12,0.11);font-weight:600">-0.13</td><td class="num" style="background:rgba(21,128,61,0.25);font-weight:600">0.29</td><td class="num" style="background:rgba(194,65,12,0.23);font-weight:600">-0.27</td><td class="num" style="background:rgba(21,128,61,0.17);font-weight:600">0.20</td><td class="num" style="background:rgba(21,128,61,0.13);font-weight:600">0.15</td></tr><tr><td><span class="party-pill" style="background:#7d7d7d">IND</span></td><td class="num" style="background:rgba(194,65,12,0.16);font-weight:600">-0.19</td><td class="num" style="background:rgba(21,128,61,0.22);font-weight:600">0.26</td><td class="num" style="background:rgba(21,128,61,0.04);font-weight:600">0.04</td><td class="num" style="background:rgba(194,65,12,0.08);font-weight:600">-0.09</td><td class="num" style="background:rgba(21,128,61,0.16);font-weight:600">0.18</td><td class="num" style="background:rgba(194,65,12,0.11);font-weight:600">-0.13</td></tr><tr><td><span class="party-pill" style="background:#c01818">LeftFront</span></td><td class="num" style="background:rgba(194,65,12,0.04);font-weight:600">-0.05</td><td class="num" style="background:rgba(21,128,61,0.01);font-weight:600">0.01</td><td class="num" style="background:rgba(21,128,61,0.13);font-weight:600">0.15</td><td class="num" style="background:rgba(21,128,61,0.03);font-weight:600">0.03</td><td class="num" style="background:rgba(194,65,12,0.15);font-weight:600">-0.18</td><td class="num" style="background:rgba(21,128,61,0.28);font-weight:600">0.33</td></tr><tr><td><span class="party-pill" style="background:#9b51e0">RJP</span></td><td class="num" style="background:rgba(21,128,61,0.42);font-weight:600">0.49</td><td class="num" style="background:rgba(194,65,12,0.15);font-weight:600">-0.18</td><td class="num" style="background:rgba(21,128,61,0.03);font-weight:600">0.03</td><td class="num" style="background:rgba(21,128,61,0.11);font-weight:600">0.12</td><td class="num" style="background:rgba(194,65,12,0.14);font-weight:600">-0.16</td><td class="num" style="background:rgba(194,65,12,0.22);font-weight:600">-0.25</td></tr></tbody></table>
+        </div>
+
+        <div class="card">
+          <h3>BJP: significance test</h3>
+          <p class="subtle">For the largest party, which demographics most strongly predict
+          its vote share? Rows where p &lt; 0.05 are flagged ✓.</p>
+          <table class="data-table">
+            <thead><tr>
+              <th>Feature</th>
+              <th class="num">r</th>
+              <th class="num">p-value</th>
+              <th>Significant?</th>
+            </tr></thead>
+            <tbody><tr><td>muslim_pct</td><td class="num">-0.380</td><td class="num">0.0027</td><td>✓</td></tr><tr><td>sc_pct</td><td class="num">-0.212</td><td class="num">0.1033</td><td></td></tr><tr><td>literacy_pct</td><td class="num">0.117</td><td class="num">0.3745</td><td></td></tr><tr><td>st_pct</td><td class="num">0.058</td><td class="num">0.6575</td><td></td></tr><tr><td>urban_pct</td><td class="num">-0.025</td><td class="num">0.8472</td><td></td></tr><tr><td>sex_ratio</td><td class="num">0.004</td><td class="num">0.9758</td><td></td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <h3>BJP performance by muslim_pct quartile</h3>
+          <p class="subtle">Constituencies binned into quartiles by muslim_pct.
+          Y-axis = mean BJP vote share within each bin.</p>
+          <div class="chart-wrap">
+            <canvas id="quartChart"></canvas>
+          </div>
+        </div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-wrap">
+      Generated by ECI Election Analyzer toolkit. All findings are constituency-level
+      correlations unless explicitly cross-validated against survey microdata. Read
+      the <a href="findings.html">full caveats</a>.
+    </div>
+  </footer>
+  <script src="gate.js"></script>
+  <script src="site.js"></script>
+  
+        <script>
+          const quart = [{"quartile": "Q1_low", "mean_share": 40.62, "mean_feature": 5.53}, {"quartile": "Q2", "mean_share": 40.88, "mean_feature": 10.61}, {"quartile": "Q3", "mean_share": 37.88, "mean_feature": 16.0}, {"quartile": "Q4_high", "mean_share": 34.76, "mean_feature": 23.7}];
+          new Chart(document.getElementById("quartChart"), {
+            type: "bar",
+            data: {
+              labels: quart.map(q => q.quartile),
+              datasets: [{
+                label: "Mean BJP vote share",
+                data: quart.map(q => q.mean_share),
+                backgroundColor: partyColor("BJP"),
+              }],
+            },
+            options: { ...chartDefaults(),
+              plugins: { legend: { display: false } },
+              scales: {
+                x: { grid: { display: false },
+                      title: { display: true, text: "muslim_pct quartile" } },
+                y: { ticks: { callback: v => v + "%" } },
+              },
+            },
+          });
+        </script>
+</body>
+</html>

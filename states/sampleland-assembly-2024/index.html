@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Overview — Sampleland — Assembly 2024</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+(function(){try{var t=localStorage.getItem('eci_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+  <script src="chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="back-bar"><div class="site-wrap"><a href="../../index.html">← All states</a></div></div><header class="site-header">
+    <div class="site-wrap">
+      <h1>Sampleland — Assembly 2024</h1>
+      <div class="site-header-right">
+        <span class="meta">⚠ FICTIONAL DEMO — synthetic 60-AC state with made-up districts and parties. Used to demonstrate every page. Numbers here are NOT real and cannot be compared to any actual Indian state.</span>
+        
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav">
+    <div class="site-wrap">
+      <ul><li><a href="index.html">Overview</a></li><li><a href="seats.html">Seats</a></li><li><a href="parties.html">Parties</a></li><li><a href="districts.html">Districts</a></li><li><a href="demographics.html">Demographics</a></li><li><a href="gender.html">Gender</a></li><li><a href="swing.html">Swing</a></li><li><a href="sir.html">SIR Impact</a></li><li><a href="survey.html">Survey</a></li><li><a href="survey_deep.html">Deep Survey</a></li><li><a href="strengths.html">Strengths & Weaknesses</a></li><li><a href="news.html">News</a></li><li><a href="findings.html">Findings</a></li></ul>
+    </div>
+  </nav>
+  <div class="site-wrap">
+    <main class="page"><div class="demo-banner">⚠ FICTIONAL DEMO DATA · Numbers on this site are SYNTHETIC and do not represent any real election. Real data must be uploaded via the admin upload page.</div>
+      
+        <h2>Overview</h2>
+        <p class="lead">Auto-generated analysis of the election results, broken down by seat, party,
+        district, demographics, gender, swing, electoral roll changes (SIR), and post-poll surveys.</p>
+
+        
+        <div class="stats-grid">
+          <div class="stat-tile">
+            <div class="label">Largest party</div>
+            <div class="value">BJP</div>
+            <div class="sub">54 of 60 seats</div>
+          </div>
+          <div class="stat-tile">
+            <div class="label">Vote share (largest)</div>
+            <div class="value">38.5%</div>
+            <div class="sub">across 60 contests</div>
+          </div>
+          <div class="stat-tile">
+            <div class="label">Majority threshold</div>
+            <div class="value">31</div>
+            <div class="sub">of 60 total seats</div>
+          </div>
+          <div class="stat-tile">
+            <div class="label">Parties contesting</div>
+            <div class="value">5</div>
+            <div class="sub">with at least one candidate</div>
+          </div>
+        </div>
+
+        <div class="two-col">
+          <div class="card">
+            <h3>Seats won by party</h3>
+            <div class="chart-wrap">
+              <canvas id="seatsChart"></canvas>
+            </div>
+          </div>
+          <div class="card">
+            <h3>Vote share by party</h3>
+            <div class="chart-wrap">
+              <canvas id="voteChart"></canvas>
+            </div>
+          </div>
+        </div>
+
+        
+            <div class="card">
+              <h3>Headline</h3>
+              <p><strong>BJP</strong> emerged with clear majority (54/60, needed 31).</p>
+              <p>Most seat-efficient: <strong>BJP</strong> (seat share 90.0% vs vote share 38.5%, +51.5 pp).  Least efficient: <strong>INC</strong> (-18.1 pp gap).</p>
+              <p>10 seats were decided by margins under 5.0 percentage points. <strong>BJP</strong> won the most close contests (7). A small uniform swing could flip the outcome in these seats.</p>
+            </div>
+        
+                <div class="card">
+                  <h3>Swing vs previous election</h3>
+                  <ul><li><strong>BJP</strong> gained <strong style="color:var(--success)">+8.4pp</strong></li><li><strong>RJP</strong> lost <strong style="color:var(--warning)">-0.3pp</strong></li><li><strong>IND</strong> lost <strong style="color:var(--warning)">-0.5pp</strong></li><li><strong>INC</strong> lost <strong style="color:var(--warning)">-7.4pp</strong></li></ul>
+                  <p><a href="swing.html">→ Full swing analysis</a></p>
+                </div>
+
+        <div class="card">
+          <h3>About this report</h3>
+          <p class="subtle">Static, self-contained website. Open <code>index.html</code> directly
+          in any browser, or host on GitHub Pages, Netlify, S3 — no server required.</p>
+          <p>Generated from constituency-level results, optionally combined with prior-election
+          results (for swing), Census-derived demographics, gender turnout, SIR electoral-roll
+          revisions, and published post-poll survey toplines. To rebuild this for a different
+          election, drop your own CSVs into <code>sample_data/</code> and run
+          <code>python build_site.py</code>.</p>
+          <p>For real data sources see the toolkit's <a href="https://lokdhaba.ashoka.edu.in"
+          target="_blank">LokDhaba</a> integration (election results),
+          <a href="https://data.opencity.in" target="_blank">OpenCity</a> (SIR rolls), and
+          <a href="https://www.lokniti.org" target="_blank">Lokniti-CSDS</a> (surveys).</p>
+        </div>
+
+        <p style="margin-top:32px"><a href="findings.html">→ Full narrative report</a></p>
+        
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-wrap">
+      Generated by ECI Election Analyzer toolkit. All findings are constituency-level
+      correlations unless explicitly cross-validated against survey microdata. Read
+      the <a href="findings.html">full caveats</a>.
+    </div>
+  </footer>
+  <script src="gate.js"></script>
+  <script src="site.js"></script>
+  
+        <script>
+          const tally = [{"party": "BJP", "seats": 54, "vote_pct": 38.45624052304865}, {"party": "INC", "seats": 6, "vote_pct": 28.12532167946957}, {"party": "RJP", "seats": 0, "vote_pct": 16.671803336254147}, {"party": "LeftFront", "seats": 0, "vote_pct": 10.527938432602662}, {"party": "IND", "seats": 0, "vote_pct": 6.218696028624971}];
+          const labels = tally.map(t => t.party);
+          const colors = labels.map(p => partyColor(p));
+
+          new Chart(document.getElementById("seatsChart"), {
+            type: "doughnut",
+            data: {
+              labels,
+              datasets: [{
+                data: tally.map(t => t.seats),
+                backgroundColor: colors,
+                borderColor: "#fff", borderWidth: 2,
+              }],
+            },
+            options: { ...chartDefaults(), scales: {} },
+          });
+
+          new Chart(document.getElementById("voteChart"), {
+            type: "bar",
+            data: {
+              labels,
+              datasets: [{
+                label: "Vote share %",
+                data: tally.map(t => t.vote_pct),
+                backgroundColor: colors,
+              }],
+            },
+            options: { ...chartDefaults(),
+              plugins: { legend: { display: false } },
+              scales: {
+                x: { grid: { display: false } },
+                y: { ticks: { callback: v => v + "%" }, grid: { color: "#eeeae0" } },
+              },
+            },
+          });
+        </script>
+</body>
+</html>

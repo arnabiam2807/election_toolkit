@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SIR Impact — Sampleland — Assembly 2024</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+(function(){try{var t=localStorage.getItem('eci_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+  <script src="chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="back-bar"><div class="site-wrap"><a href="../../index.html">← All states</a></div></div><header class="site-header">
+    <div class="site-wrap">
+      <h1>Sampleland — Assembly 2024</h1>
+      <div class="site-header-right">
+        <span class="meta">⚠ FICTIONAL DEMO — synthetic 60-AC state with made-up districts and parties. Used to demonstrate every page. Numbers here are NOT real and cannot be compared to any actual Indian state.</span>
+        
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav">
+    <div class="site-wrap">
+      <ul><li><a href="index.html">Overview</a></li><li><a href="seats.html">Seats</a></li><li><a href="parties.html">Parties</a></li><li><a href="districts.html">Districts</a></li><li><a href="demographics.html">Demographics</a></li><li><a href="gender.html">Gender</a></li><li><a href="swing.html">Swing</a></li><li><a href="sir.html">SIR Impact</a></li><li><a href="survey.html">Survey</a></li><li><a href="survey_deep.html">Deep Survey</a></li><li><a href="strengths.html">Strengths & Weaknesses</a></li><li><a href="news.html">News</a></li><li><a href="findings.html">Findings</a></li></ul>
+    </div>
+  </nav>
+  <div class="site-wrap">
+    <main class="page"><div class="demo-banner">⚠ FICTIONAL DEMO DATA · Numbers on this site are SYNTHETIC and do not represent any real election. Real data must be uploaded via the admin upload page.</div>
+      
+        <h2>SIR (Special Intensive Revision) impact</h2>
+        <p class="lead">ECI's 2025–26 electoral roll cleanup. This page tracks how many
+        electors were deleted, where, and what — if any — patterns those deletions show.</p>
+
+        
+        <div class="stats-grid">
+          <div class="stat-tile">
+            <div class="label">Total electors deleted</div>
+            <div class="value">685,096</div>
+            <div class="sub">across 60 constituencies</div>
+          </div>
+          <div class="stat-tile">
+            <div class="label">State deletion rate</div>
+            <div class="value">5.2%</div>
+            <div class="sub">of draft roll</div>
+          </div>
+          <div class="stat-tile">
+            <div class="label">Worst-hit AC</div>
+            <div class="value">9.6%</div>
+            <div class="sub">peak deletion rate</div>
+          </div>
+          <div class="stat-tile">
+            <div class="label">ACs above 10%</div>
+            <div class="value">0</div>
+            <div class="sub">deletion rate</div>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>Distribution of AC-level deletion rates</h3>
+          <div class="chart-wrap">
+            <canvas id="histChart"></canvas>
+          </div>
+        </div>
+
+        <div class="card">
+          <h3>15 worst-hit constituencies</h3>
+          <table class="data-table">
+            <thead><tr>
+              <th>Constituency</th><th>District</th>
+              <th class="num">Draft</th><th class="num">Final</th>
+              <th class="num">Deletions</th><th class="num">% deleted</th>
+            </tr></thead>
+            <tbody><tr><td>AC-08</td><td>South</td><td class="num">240,348</td><td class="num">217,353</td><td class="num">22,995</td><td class="num">9.6%</td></tr><tr><td>AC-47</td><td>Coast</td><td class="num">235,569</td><td class="num">214,174</td><td class="num">21,395</td><td class="num">9.1%</td></tr><tr><td>AC-49</td><td>Coast</td><td class="num">208,758</td><td class="num">189,979</td><td class="num">18,779</td><td class="num">9.0%</td></tr><tr><td>AC-14</td><td>South</td><td class="num">190,459</td><td class="num">176,583</td><td class="num">13,876</td><td class="num">7.3%</td></tr><tr><td>AC-45</td><td>Coast</td><td class="num">192,500</td><td class="num">179,522</td><td class="num">12,978</td><td class="num">6.7%</td></tr><tr><td>AC-11</td><td>South</td><td class="num">187,975</td><td class="num">175,417</td><td class="num">12,558</td><td class="num">6.7%</td></tr><tr><td>AC-24</td><td>West</td><td class="num">174,029</td><td class="num">162,449</td><td class="num">11,580</td><td class="num">6.7%</td></tr><tr><td>AC-54</td><td>Border</td><td class="num">268,433</td><td class="num">250,680</td><td class="num">17,753</td><td class="num">6.6%</td></tr><tr><td>AC-41</td><td>Hill</td><td class="num">224,945</td><td class="num">210,275</td><td class="num">14,670</td><td class="num">6.5%</td></tr><tr><td>AC-32</td><td>Central</td><td class="num">205,833</td><td class="num">192,725</td><td class="num">13,108</td><td class="num">6.4%</td></tr><tr><td>AC-20</td><td>East</td><td class="num">259,940</td><td class="num">243,596</td><td class="num">16,344</td><td class="num">6.3%</td></tr><tr><td>AC-38</td><td>Hill</td><td class="num">190,755</td><td class="num">178,826</td><td class="num">11,929</td><td class="num">6.2%</td></tr><tr><td>AC-44</td><td>Coast</td><td class="num">231,548</td><td class="num">217,099</td><td class="num">14,449</td><td class="num">6.2%</td></tr><tr><td>AC-48</td><td>Coast</td><td class="num">212,647</td><td class="num">199,687</td><td class="num">12,960</td><td class="num">6.1%</td></tr><tr><td>AC-43</td><td>Coast</td><td class="num">247,657</td><td class="num">233,180</td><td class="num">14,477</td><td class="num">5.8%</td></tr></tbody>
+          </table>
+        </div>
+
+        
+                <div class="card">
+                  <h3>At-risk seats: deletions exceed prior-election margin</h3>
+                  <div class="caveat">
+                    Sensitivity flag, NOT a prediction. Deletions removing more electors than
+                    the previous winning margin doesn't mean the seat will flip — it means the
+                    margin alone can't absorb the change.
+                  </div>
+                  <p>32 previously-won seats fall in this category.</p>
+                  <div class="chart-wrap">
+                    <canvas id="atRiskChart"></canvas>
+                  </div>
+                </div>
+
+        <div class="card">
+          <h3>Demographic correlation with deletion rate</h3>
+          <p class="subtle">Pearson r between deletion_pct and each demographic feature
+          across constituencies. Same ecological-fallacy caveat as elsewhere.</p>
+          <table class="data-table">
+            <thead><tr><th>Feature</th><th class="num">r</th>
+              <th class="num">p</th><th>Significant</th></tr></thead>
+            <tbody><tr><td>muslim_pct</td><td class="num">0.564</td><td class="num">0.0000</td><td>✓</td></tr><tr><td>urban_pct</td><td class="num">0.406</td><td class="num">0.0013</td><td>✓</td></tr><tr><td>literacy_pct</td><td class="num">-0.342</td><td class="num">0.0075</td><td>✓</td></tr><tr><td>sc_pct</td><td class="num">-0.241</td><td class="num">0.0635</td><td></td></tr><tr><td>st_pct</td><td class="num">-0.209</td><td class="num">0.1095</td><td></td></tr><tr><td>sex_ratio</td><td class="num">-0.085</td><td class="num">0.5181</td><td></td></tr></tbody>
+          </table>
+        </div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-wrap">
+      Generated by ECI Election Analyzer toolkit. All findings are constituency-level
+      correlations unless explicitly cross-validated against survey microdata. Read
+      the <a href="findings.html">full caveats</a>.
+    </div>
+  </footer>
+  <script src="gate.js"></script>
+  <script src="site.js"></script>
+  
+        <script>
+          const hist = [{"bin": "0-2%", "count": 0}, {"bin": "2-4%", "count": 10}, {"bin": "4-6%", "count": 36}, {"bin": "6-8%", "count": 11}, {"bin": "8-10%", "count": 3}, {"bin": "10-15%", "count": 0}, {"bin": "15-20%", "count": 0}];
+          new Chart(document.getElementById("histChart"), {
+            type: "bar",
+            data: {
+              labels: hist.map(h => h.bin),
+              datasets: [{ label: "Constituencies",
+                data: hist.map(h => h.count),
+                backgroundColor: "rgba(31,56,100,0.7)" }],
+            },
+            options: { ...chartDefaults(),
+              plugins: { legend: { display: false } },
+              scales: {
+                x: { grid: { display: false },
+                      title: { display: true, text: "Deletion rate" } },
+                y: { title: { display: true, text: "# constituencies" } },
+              },
+            },
+          });
+        </script>
+        
+                <script>
+                  (function() {
+                    const ar = [{"party": "INC", "count": 18}, {"party": "BJP", "count": 13}, {"party": "RJP", "count": 1}];
+                    new Chart(document.getElementById("atRiskChart"), {
+                      type: "bar",
+                      data: {
+                        labels: ar.map(a => a.party),
+                        datasets: [{ label: "At-risk seats",
+                          data: ar.map(a => a.count),
+                          backgroundColor: ar.map(a => partyColor(a.party)) }],
+                      },
+                      options: { ...chartDefaults(),
+                        plugins: { legend: { display: false } },
+                        scales: { x: { grid: { display: false } } },
+                      },
+                    });
+                  })();
+                </script>
+</body>
+</html>

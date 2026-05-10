@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Findings — Sampleland — Assembly 2024</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+(function(){try{var t=localStorage.getItem('eci_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+  <script src="chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="back-bar"><div class="site-wrap"><a href="../../index.html">← All states</a></div></div><header class="site-header">
+    <div class="site-wrap">
+      <h1>Sampleland — Assembly 2024</h1>
+      <div class="site-header-right">
+        <span class="meta">⚠ FICTIONAL DEMO — synthetic 60-AC state with made-up districts and parties. Used to demonstrate every page. Numbers here are NOT real and cannot be compared to any actual Indian state.</span>
+        
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav">
+    <div class="site-wrap">
+      <ul><li><a href="index.html">Overview</a></li><li><a href="seats.html">Seats</a></li><li><a href="parties.html">Parties</a></li><li><a href="districts.html">Districts</a></li><li><a href="demographics.html">Demographics</a></li><li><a href="gender.html">Gender</a></li><li><a href="swing.html">Swing</a></li><li><a href="sir.html">SIR Impact</a></li><li><a href="survey.html">Survey</a></li><li><a href="survey_deep.html">Deep Survey</a></li><li><a href="strengths.html">Strengths & Weaknesses</a></li><li><a href="news.html">News</a></li><li><a href="findings.html">Findings</a></li></ul>
+    </div>
+  </nav>
+  <div class="site-wrap">
+    <main class="page"><div class="demo-banner">⚠ FICTIONAL DEMO DATA · Numbers on this site are SYNTHETIC and do not represent any real election. Real data must be uploaded via the admin upload page.</div>
+      
+        <h2>Full findings</h2>
+        <p class="lead">Auto-generated narrative combining all eight analyses. Every finding
+        is tagged with the data signal it came from.</p>
+        <div class="card">
+          <h3>Headline</h3>
+          <p><strong>BJP</strong> emerged with clear majority (54/60, needed 31).</p>
+          <p>Most seat-efficient: <strong>BJP</strong> (seat share 90.0% vs vote share 38.5%, +51.5 pp).  Least efficient: <strong>INC</strong> (-18.1 pp gap).</p>
+          <p>10 seats were decided by margins under 5.0 percentage points. <strong>BJP</strong> won the most close contests (7). A small uniform swing could flip the outcome in these seats.</p>
+        </div>
+<div class="card"><h3>Swing</h3><div class="finding"><strong>Biggest vote-share gainer:</strong> BJP (+8.4 pp vs prior election).</div><div class="finding"><strong>Biggest vote-share loser:</strong> INC (-7.4 pp vs prior election).</div><div class="finding"><strong>34 seats flipped INC → BJP.</strong></div><div class="finding"><strong>1 seats flipped RJP → BJP.</strong></div></div>
+<div class="card"><h3>Demographic correlations</h3><div class="finding"><strong>BJP</strong> got fewer votes in ACs with higher <code>muslim_pct</code> (r=-0.38, p=0.0027). Note: correlation across constituencies, not individual voting behavior.</div><div class="finding"><strong>INC</strong> got more votes in ACs with higher <code>muslim_pct</code> (r=0.29, p=0.0244). Note: correlation across constituencies, not individual voting behavior.</div><div class="finding"><strong>INC</strong> got fewer votes in ACs with higher <code>literacy_pct</code> (r=-0.273, p=0.035). Note: correlation across constituencies, not individual voting behavior.</div><div class="finding"><strong>RJP</strong> got more votes in ACs with higher <code>sc_pct</code> (r=0.493, p=0.0001). Note: correlation across constituencies, not individual voting behavior.</div><div class="finding"><strong>LeftFront</strong> got more votes in ACs with higher <code>urban_pct</code> (r=0.332, p=0.0096). Note: correlation across constituencies, not individual voting behavior.</div></div>
+<div class="card"><h3>Survey cross-validation</h3><div class="finding success"><strong>Muslim → BJP:</strong> survey says 8% voted that way; ECI ecological correlation r=-0.38 (p=0.0027) — consistent.</div><div class="finding success"><strong>SC → RJP:</strong> survey says 38% voted that way; ECI ecological correlation r=0.493 (p=0.0001) — consistent.</div></div>
+<div class="card"><h3>SIR impact</h3><div class="finding warning"><strong>SIR removed 5.23% of the rolls</strong> (685,096 electors across 60 ACs). Median AC deletion rate: 5.17%.</div><div class="finding warning"><strong>32 previously-won seats had deletions exceeding the 2021 margin.</strong> By previous winner: INC (18), BJP (13), RJP (1). These are sensitivity flags, not predictions.</div><div class="finding warning"><strong>Gender skew:</strong> women deleted at higher rate than men in 60 ACs vs 0 the other way. Median skew: 0.86 pp.</div><div class="finding warning"><strong>Deletion rate higher in ACs with higher <code>muslim_pct</code></strong> (r=0.564, p=0.0). Same ecological-fallacy caveat applies.</div><div class="finding warning"><strong>Deletion rate higher in ACs with higher <code>urban_pct</code></strong> (r=0.406, p=0.0013). Same ecological-fallacy caveat applies.</div></div>
+<div class="caveat">Demographic and SIR findings are CONSTITUENCY-LEVEL CORRELATIONS, not statements about how individual voters behaved or why electors were deleted. Survey claims are individual-level but rely on weighted samples — cross-validation against ECI ecological correlations helps but doesn't establish causation.</div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-wrap">
+      Generated by ECI Election Analyzer toolkit. All findings are constituency-level
+      correlations unless explicitly cross-validated against survey microdata. Read
+      the <a href="findings.html">full caveats</a>.
+    </div>
+  </footer>
+  <script src="gate.js"></script>
+  <script src="site.js"></script>
+  
+</body>
+</html>

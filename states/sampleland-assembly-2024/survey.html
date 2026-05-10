@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Survey — Sampleland — Assembly 2024</title>
+  <link rel="stylesheet" href="style.css">
+  <script>
+(function(){try{var t=localStorage.getItem('eci_theme');if(!t){t=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();
+</script>
+  <script src="chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="back-bar"><div class="site-wrap"><a href="../../index.html">← All states</a></div></div><header class="site-header">
+    <div class="site-wrap">
+      <h1>Sampleland — Assembly 2024</h1>
+      <div class="site-header-right">
+        <span class="meta">⚠ FICTIONAL DEMO — synthetic 60-AC state with made-up districts and parties. Used to demonstrate every page. Numbers here are NOT real and cannot be compared to any actual Indian state.</span>
+        
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">☾</button>
+      </div>
+    </div>
+  </header>
+  <nav class="site-nav">
+    <div class="site-wrap">
+      <ul><li><a href="index.html">Overview</a></li><li><a href="seats.html">Seats</a></li><li><a href="parties.html">Parties</a></li><li><a href="districts.html">Districts</a></li><li><a href="demographics.html">Demographics</a></li><li><a href="gender.html">Gender</a></li><li><a href="swing.html">Swing</a></li><li><a href="sir.html">SIR Impact</a></li><li><a href="survey.html">Survey</a></li><li><a href="survey_deep.html">Deep Survey</a></li><li><a href="strengths.html">Strengths & Weaknesses</a></li><li><a href="news.html">News</a></li><li><a href="findings.html">Findings</a></li></ul>
+    </div>
+  </nav>
+  <div class="site-wrap">
+    <main class="page"><div class="demo-banner">⚠ FICTIONAL DEMO DATA · Numbers on this site are SYNTHETIC and do not represent any real election. Real data must be uploaded via the admin upload page.</div>
+      
+        <h2>Post-poll survey cross-validation</h2>
+        <p class="lead">ECI gives ecological data; surveys give individual-level data.
+        They answer different questions but should be consistent. When they aren't,
+        that's interesting — and worth investigating.</p>
+
+        
+            <div class="card">
+              <h3>Vote by religion</h3>
+              <div class="chart-wrap">
+                <canvas id="survey_religion_chart"></canvas>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Vote by caste</h3>
+              <div class="chart-wrap">
+                <canvas id="survey_caste_chart"></canvas>
+              </div>
+            </div>
+            <div class="card">
+              <h3>Vote by locality</h3>
+              <div class="chart-wrap">
+                <canvas id="survey_locality_chart"></canvas>
+              </div>
+            </div>
+
+        <div class="card">
+          <h3>Cross-validation summary</h3>
+          <p class="subtle">For each survey claim, the AC-level Pearson correlation against
+          the relevant demographic feature, and a consistency flag.</p>
+          <table class="data-table">
+            <thead><tr>
+              <th>Group type</th><th>Group</th><th>Party</th>
+              <th class="num">Survey %</th><th class="num">ECI r</th><th>Flag</th>
+            </tr></thead>
+            <tbody><tr><td>religion</td><td>Hindu</td><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">48.0%</td><td class="num">—</td><td><span style="color:var(--text-muted)">unverifiable</span></td></tr><tr><td>religion</td><td>Hindu</td><td><span class="party-pill" style="background:#19aaed">INC</span></td><td class="num">24.0%</td><td class="num">—</td><td><span style="color:var(--text-muted)">unverifiable</span></td></tr><tr><td>religion</td><td>Muslim</td><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">8.0%</td><td class="num">-0.38</td><td><span style="color:var(--success)">consistent</span></td></tr><tr><td>religion</td><td>Muslim</td><td><span class="party-pill" style="background:#19aaed">INC</span></td><td class="num">42.0%</td><td class="num">0.29</td><td><span style="color:var(--accent)">partial</span></td></tr><tr><td>religion</td><td>Muslim</td><td><span class="party-pill" style="background:#9b51e0">RJP</span></td><td class="num">35.0%</td><td class="num">0.033</td><td><span style="color:var(--text-muted)">weak_signal</span></td></tr><tr><td>caste</td><td>SC</td><td><span class="party-pill" style="background:#9b51e0">RJP</span></td><td class="num">38.0%</td><td class="num">0.493</td><td><span style="color:var(--success)">consistent</span></td></tr><tr><td>caste</td><td>SC</td><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">32.0%</td><td class="num">-0.212</td><td><span style="color:var(--text-muted)">weak_signal</span></td></tr><tr><td>caste</td><td>ST</td><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">41.0%</td><td class="num">0.058</td><td><span style="color:var(--text-muted)">weak_signal</span></td></tr><tr><td>locality</td><td>Urban</td><td><span class="party-pill" style="background:#ff8c00">BJP</span></td><td class="num">52.0%</td><td class="num">-0.025</td><td><span style="color:var(--text-muted)">weak_signal</span></td></tr><tr><td>locality</td><td>Urban</td><td><span class="party-pill" style="background:#c01818">LeftFront</span></td><td class="num">18.0%</td><td class="num">0.332</td><td><span style="color:var(--accent)">partial</span></td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="caveat">
+          <strong>Source disclosure:</strong> Survey numbers in this view are illustrative.
+          For real Lokniti-CSDS toplines, build this CSV from articles published in
+          The Hindu / Frontline. Microdata is available on request from CSDS only.
+        </div>
+    </main>
+  </div>
+  <footer class="site-footer">
+    <div class="site-wrap">
+      Generated by ECI Election Analyzer toolkit. All findings are constituency-level
+      correlations unless explicitly cross-validated against survey microdata. Read
+      the <a href="findings.html">full caveats</a>.
+    </div>
+  </footer>
+  <script src="gate.js"></script>
+  <script src="site.js"></script>
+  
+              <script>
+                (function() {
+                  const cd = [{"group": "Hindu", "BJP": 48.0, "INC": 24.0}, {"group": "Muslim", "BJP": 8.0, "INC": 42.0, "RJP": 35.0}];
+                  const ap = ["BJP", "INC", "RJP"];
+                  new Chart(document.getElementById("survey_religion_chart"), {
+                    type: "bar",
+                    data: {
+                      labels: cd.map(c => c.group),
+                      datasets: ap.map(p => ({
+                        label: p,
+                        data: cd.map(c => c[p] || 0),
+                        backgroundColor: partyColor(p),
+                      })),
+                    },
+                    options: { ...chartDefaults(),
+                      indexAxis: "y",
+                      scales: {
+                        x: { stacked: true, max: 100,
+                              ticks: { callback: v => v + "%" } },
+                        y: { stacked: true, grid: { display: false } },
+                      },
+                    },
+                  });
+                })();
+              </script>
+              <script>
+                (function() {
+                  const cd = [{"group": "SC", "RJP": 38.0, "BJP": 32.0}, {"group": "ST", "BJP": 41.0}];
+                  const ap = ["BJP", "RJP"];
+                  new Chart(document.getElementById("survey_caste_chart"), {
+                    type: "bar",
+                    data: {
+                      labels: cd.map(c => c.group),
+                      datasets: ap.map(p => ({
+                        label: p,
+                        data: cd.map(c => c[p] || 0),
+                        backgroundColor: partyColor(p),
+                      })),
+                    },
+                    options: { ...chartDefaults(),
+                      indexAxis: "y",
+                      scales: {
+                        x: { stacked: true, max: 100,
+                              ticks: { callback: v => v + "%" } },
+                        y: { stacked: true, grid: { display: false } },
+                      },
+                    },
+                  });
+                })();
+              </script>
+              <script>
+                (function() {
+                  const cd = [{"group": "Urban", "BJP": 52.0, "LeftFront": 18.0}];
+                  const ap = ["BJP", "LeftFront"];
+                  new Chart(document.getElementById("survey_locality_chart"), {
+                    type: "bar",
+                    data: {
+                      labels: cd.map(c => c.group),
+                      datasets: ap.map(p => ({
+                        label: p,
+                        data: cd.map(c => c[p] || 0),
+                        backgroundColor: partyColor(p),
+                      })),
+                    },
+                    options: { ...chartDefaults(),
+                      indexAxis: "y",
+                      scales: {
+                        x: { stacked: true, max: 100,
+                              ticks: { callback: v => v + "%" } },
+                        y: { stacked: true, grid: { display: false } },
+                      },
+                    },
+                  });
+                })();
+              </script>
+</body>
+</html>
