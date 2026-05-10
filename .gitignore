@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+.env
+venv/
+output/
+news_cache/
+sir_cache/
+survey_cache/
+*.swp
+.idea/
+.vscode/

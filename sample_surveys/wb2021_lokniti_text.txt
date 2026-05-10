@@ -1,0 +1,142 @@
+West Bengal Post Poll 2021-Survey Findings
+Lokniti-CSDS Page 1
+About the Survey: The Post Poll Survey was conducted between March 28 and May 1, 2021 among 4223 voters
+at 200 polling stations spread across 40 constituencies of West Bengal.
+Q1: Some people here told us that they could not vote in the just held Vidhan Sabha elections.
+How about you - were you able to vote or not?
+N (%)
+1: Yes, Voted 4100 97.1
+2: No, Could not vote 111 2.6
+8: No response 12 .3
+Total 4223 100.0
+a: (If answer is '1. Voted' in Q1) So which party or candidate did you vote for from
+this assembly constituency?
+N (%) Valid
+(%)
+Valid 01: Indian National Congress (INC) 161 3.8 3.9
+02: Bharatiya Janata Party (BJP) 1547 36.6 37.7
+03: All India Trinamool Congress (AITC/TMC) 1965 46.5 47.9
+04: Communist Party of India-Marxist (CPI-M) 158 3.7 3.8
+05: Communist Party of India (CPI) 25 .6 .6
+06: All India Forward Bloc (AIFB) 24 .6 .6
+07: Revolutionary Socialist Party (RSP) 7 .2 .2
+09: Socialist Unity Centre of India Communist (SUCI-C/SUCI) 8 .2 .2
+11: Indian Secular Front (ISF) 34 .8 .8
+12: Gorkha Janmukti Morcha (GJM/GJMM) 46 1.1 1.1
+16: Bahujan Samaj Party (BSP) 6 .1 .1
+19: All Jharkhand Students Union Party (AJSUP) 20 .5 .5
+80: Independent 57 1.4 1.4
+90: NOTA/No party 21 .5 .5
+98: Don't want to reveal/No response (NR) 20 .5 .5
+Total 4100 97.1 100.0
+Missing 99: Not applicable 123 2.9
+Total 4223 100.0
+b: (If answer is '1. Voted' in Q1) Would you say that the party/candidate you voted
+for was the one you really wanted to vote for, or you decided to vote for it just to
+ensure the defeat of another party/candidate?
+N (%) Valid (%)
+Valid 1: Voted for one I wanted to vote 3157 74.8 77.0
+2: Voted to defeat someone else 437 10.4 10.7
+3: Bit of both 244 5.8 6.0
+4: Other reason 133 3.1 3.2
+8: No response 128 3.0 3.1
+Total 4100 97.1 100.0
+c: (If answer is '1 Voted' in Q1) When did you finally make up your mind about
+whom to vote for?
+N (%) Valid (%)
+Valid 1: On the day of voting 616 14.6 15.0
+2: A day or two before voting 375 8.9 9.1
+3: During the campaign 495 11.7 12.1
+4: After announcement of candidates 536 12.7 13.1
+5: Before the campaign started 1880 44.5 45.9
+6: Others 63 1.5 1.5
+8: No response 134 3.2 3.3
+Total 4100 97.1 100.0
+e: (If answer is '1. Voted' in Q1) What was the most important issue for you while
+voting in this assembly election?
+N (%) Valid
+(%)
+Valid 01: Development 1332 31.5 32.5
+02: Government's work/performance 170 4.0 4.1
+03: State Government's welfare schemes 65 1.5 1.6
+05: Asol Poriborton/removing/defeating/opposing 198 4.7 4.8
+07: Vote for Mamata Banerjee (specifically) 76 1.8 1.9
+15: Inflation/price rise/LPG prices 86 2.0 2.1
+16: Unemployment/jobs/recruitment/lack of industries 376 8.9 9.2
+17: Poverty/hunger/financial problem 48 1.1 1.2
+18: Electricity/water 149 3.5 3.6
+25: Corruption/scams/bribes 69 1.6 1.7
+28: Women's safety or a specific women's issue 28 .7 .7
+35: Against CAA-NRC 18 .4 .4
+97: Some other issue not mentioned above 157 3.7 3.8
+98: Can't say/No response 932 22.1 22.7
+Total 4100 97.1 100.0
+Q5: After the assembly elections, who do you want to see as the next Chief Minister of West
+Bengal?
+N (%)
+01: Mamata Banerjee 1783 42.2
+02: Abhishek Banerjee 77 1.8
+20: Suvendu Adhikari 109 2.6
+21: Dilip Ghosh 210 5.0
+27: Mithun Chakraborty 36 .9
+29: Any other leader from BJP 333 7.9
+51: Sourav Ganguly 63 1.5
+98: No response/Can't say 1045 24.7
+Total 4223 100.0
+Q7: Are you satisfied or dissatisfied with the work done by the Trinamool Congress-led
+government in West Bengal during the last five years?
+N (%)
+1: Fully satisfied 1622 38.4
+2: Somewhat satisfied 1271 30.1
+3: Somewhat dissatisfied 382 9.1
+4: Fully dissatisfied 667 15.8
+8: No response 281 6.6
+Total 4223 100.0
+Q11: Now I will ask you about the assessment of the work done by the Mamata Banerjee
+government in the state in the last five years. Do you think that the following have
+improved or deteriorated?
+a: Condition of roads
+N (%)
+1: Improved 3056 72.4
+2: Deteriorated 775 18.4
+3: Remained same 341 8.1
+8: No Response 51 1.2
+Total 4223 100.0
+b: Supply of electricity
+N (%)
+1: Improved 3323 78.7
+2: Deteriorated 424 10.0
+3: Remained same 426 10.1
+8: No Response 50 1.2
+Total 4223 100.0
+c: Supply of drinking water
+N (%)
+1: Improved 2314 54.8
+2: Deteriorated 1260 29.8
+3: Remained same 606 14.4
+8: No Response 43 1.0
+Total 4223 100.0
+h: Job opportunities
+N (%)
+1: Improved 905 21.4
+2: Deteriorated 2172 51.4
+3: Remained same 885 21.0
+8: No Response 261 6.2
+Total 4223 100.0
+Q17: Who among these two leaders do you like more - Narendra Modi or Mamata Banerjee?
+N (%)
+1: Narendra Modi 1202 28.5
+2: Mamata Banerjee 1910 45.2
+3: Neither 309 7.3
+4: Both 509 12.0
+8: No response 293 6.9
+Total 4223 100.0
+Q18: I'll read out the names of a few government schemes and facilities. Please tell me during
+the last five years have you or a household member benefited from or availed of them?
+a: Kanyashree Prakalpa (Financial aid to girls from poor families)
+N (%)
+1: Benefited 1436 34.0
+2: Not Benefited 2178 51.6
+3: Not eligible 585 13.9
+8: No response 24 .6
+Total 4223 100.0

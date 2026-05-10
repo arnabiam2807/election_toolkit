@@ -1,0 +1,11 @@
+source,survey,election,state,group_type,group,party,vote_pct
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,religion,Hindu,BJP,48
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,religion,Hindu,INC,24
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,religion,Muslim,BJP,8
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,religion,Muslim,INC,42
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,religion,Muslim,RJP,35
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,caste,SC,RJP,38
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,caste,SC,BJP,32
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,caste,ST,BJP,41
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,locality,Urban,BJP,52
+Lokniti-fake,WB Post-poll 2024,Sampleland 2024,Sampleland,locality,Urban,LeftFront,18
