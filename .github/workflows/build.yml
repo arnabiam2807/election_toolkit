@@ -1,0 +1,63 @@
+name: Build and deploy site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "state_data/**"
+      - "eci_analyzer/**"
+      - "build_site.py"
+      - "build_site_from_state_data.py"
+      - ".github/workflows/build.yml"
+  workflow_dispatch:  # allow manual trigger from Actions tab
+
+permissions:
+  contents: write   # needed to push to gh-pages
+  pages: write
+  id-token: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/pip
+          key: pip-${{ hashFiles('requirements.txt') }}
+
+      - name: Install dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build site from uploaded data
+        env:
+          SITE_PASSWORD: ${{ secrets.SITE_PASSWORD }}
+          ADMIN_URL: ${{ secrets.ADMIN_URL }}
+        run: |
+          # Build using whatever's in state_data/. Falls back to demo data
+          # if state_data/ is empty.
+          if [ -d "state_data" ] && [ "$(ls -A state_data 2>/dev/null)" ]; then
+            python build_site_from_state_data.py
+          else
+            python generate_sample_data.py
+            python build_site.py
+          fi
+
+      - name: Deploy to gh-pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./output/site
+          publish_branch: gh-pages
+          force_orphan: true
+          commit_message: "Deploy: ${{ github.event.head_commit.message }}"
